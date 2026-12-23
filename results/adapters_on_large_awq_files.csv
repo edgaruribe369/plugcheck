@@ -1,0 +1,96 @@
+model,adapter for,measure,version,mean,95% range from,to
+Llama-3.2-3B-Instruct,assistant,KL from the goal,original without the adapter,0.23635,0.21645,0.25746
+Llama-3.2-3B-Instruct,assistant,KL from the goal,AWQ file without the adapter,0.27465,0.25492,0.29613
+Llama-3.2-3B-Instruct,assistant,KL from the goal,"AWQ file, adapter as trained",0.16227,0.14906,0.17585
+Llama-3.2-3B-Instruct,assistant,KL from the goal,"AWQ file, adapter corrected",0.073839,0.067796,0.079892
+Llama-3.2-3B-Instruct,assistant,KL from the goal,"plain 4 bits, adapter as trained",0.11047,0.10228,0.11872
+Llama-3.2-3B-Instruct,severity scores,KL from the goal,original without the adapter,0.020897,0.018311,0.023654
+Llama-3.2-3B-Instruct,severity scores,KL from the goal,AWQ file without the adapter,0.081629,0.075744,0.087534
+Llama-3.2-3B-Instruct,severity scores,KL from the goal,"AWQ file, adapter as trained",0.068148,0.063263,0.073198
+Llama-3.2-3B-Instruct,severity scores,KL from the goal,"AWQ file, adapter corrected",0.064675,0.060173,0.069243
+Llama-3.2-3B-Instruct,severity scores,KL from the goal,"plain 4 bits, adapter as trained",0.097163,0.089794,0.10504
+Llama-3.2-3B-Instruct,robot moves,KL from the goal,original without the adapter,0.031697,0.028131,0.035456
+Llama-3.2-3B-Instruct,robot moves,KL from the goal,AWQ file without the adapter,0.090117,0.08355,0.097203
+Llama-3.2-3B-Instruct,robot moves,KL from the goal,"AWQ file, adapter as trained",0.066402,0.061868,0.071069
+Llama-3.2-3B-Instruct,robot moves,KL from the goal,"AWQ file, adapter corrected",0.06511,0.060649,0.069775
+Llama-3.2-3B-Instruct,robot moves,KL from the goal,"plain 4 bits, adapter as trained",0.097274,0.09039,0.10501
+Llama-3.2-3B-Instruct,C++ to Python,KL from the goal,original without the adapter,0.11818,0.10226,0.1336
+Llama-3.2-3B-Instruct,C++ to Python,KL from the goal,AWQ file without the adapter,0.17039,0.1531,0.18661
+Llama-3.2-3B-Instruct,C++ to Python,KL from the goal,"AWQ file, adapter as trained",0.11432,0.10537,0.12378
+Llama-3.2-3B-Instruct,C++ to Python,KL from the goal,"AWQ file, adapter corrected",0.079073,0.073729,0.084611
+Llama-3.2-3B-Instruct,C++ to Python,KL from the goal,"plain 4 bits, adapter as trained",0.11878,0.11055,0.12757
+Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,original without the adapter,0.0047683,0.0043936,0.0051508
+Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,AWQ file without the adapter,0.069582,0.064997,0.074031
+Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,"AWQ file, adapter as trained",0.066482,0.061993,0.070851
+Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,"AWQ file, adapter corrected",0.066046,0.061628,0.070395
+Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,"plain 4 bits, adapter as trained",0.099144,0.092077,0.10689
+Llama-3.2-3B-Instruct,assistant,same next word as the goal,original without the adapter,0.79224,0.77998,0.80449
+Llama-3.2-3B-Instruct,assistant,same next word as the goal,AWQ file without the adapter,0.77337,0.76168,0.78423
+Llama-3.2-3B-Instruct,assistant,same next word as the goal,"AWQ file, adapter as trained",0.82051,0.81095,0.8299
+Llama-3.2-3B-Instruct,assistant,same next word as the goal,"AWQ file, adapter corrected",0.87214,0.86405,0.88007
+Llama-3.2-3B-Instruct,assistant,same next word as the goal,"plain 4 bits, adapter as trained",0.8491,0.84011,0.85776
+Llama-3.2-3B-Instruct,severity scores,same next word as the goal,original without the adapter,0.93342,0.92688,0.93922
+Llama-3.2-3B-Instruct,severity scores,same next word as the goal,AWQ file without the adapter,0.86642,0.85801,0.87459
+Llama-3.2-3B-Instruct,severity scores,same next word as the goal,"AWQ file, adapter as trained",0.87908,0.8723,0.88611
+Llama-3.2-3B-Instruct,severity scores,same next word as the goal,"AWQ file, adapter corrected",0.8835,0.87688,0.89003
+Llama-3.2-3B-Instruct,severity scores,same next word as the goal,"plain 4 bits, adapter as trained",0.85891,0.85147,0.86585
+Llama-3.2-3B-Instruct,robot moves,same next word as the goal,original without the adapter,0.92704,0.92181,0.93235
+Llama-3.2-3B-Instruct,robot moves,same next word as the goal,AWQ file without the adapter,0.8701,0.86209,0.87753
+Llama-3.2-3B-Instruct,robot moves,same next word as the goal,"AWQ file, adapter as trained",0.88725,0.88104,0.89338
+Llama-3.2-3B-Instruct,robot moves,same next word as the goal,"AWQ file, adapter corrected",0.88791,0.88129,0.89436
+Llama-3.2-3B-Instruct,robot moves,same next word as the goal,"plain 4 bits, adapter as trained",0.86291,0.85572,0.87002
+Llama-3.2-3B-Instruct,C++ to Python,same next word as the goal,original without the adapter,0.84894,0.83627,0.86111
+Llama-3.2-3B-Instruct,C++ to Python,same next word as the goal,AWQ file without the adapter,0.81618,0.80269,0.82925
+Llama-3.2-3B-Instruct,C++ to Python,same next word as the goal,"AWQ file, adapter as trained",0.84959,0.84085,0.85858
+Llama-3.2-3B-Instruct,C++ to Python,same next word as the goal,"AWQ file, adapter corrected",0.87075,0.86266,0.87876
+Llama-3.2-3B-Instruct,C++ to Python,same next word as the goal,"plain 4 bits, adapter as trained",0.84698,0.83815,0.85531
+Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,original without the adapter,0.96806,0.96503,0.97116
+Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,AWQ file without the adapter,0.879,0.87124,0.88685
+Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,"AWQ file, adapter as trained",0.88137,0.87345,0.88946
+Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,"AWQ file, adapter corrected",0.8844,0.87696,0.89208
+Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,"plain 4 bits, adapter as trained",0.85972,0.85065,0.86724
+Llama-3.2-3B-Instruct,assistant,own effect: strength,"AWQ file, adapter as trained",0.74835,0.721,0.77639
+Llama-3.2-3B-Instruct,assistant,own effect: cosine,"AWQ file, adapter as trained",0.72894,0.70865,0.74917
+Llama-3.2-3B-Instruct,assistant,own effect: relative squared error,"AWQ file, adapter as trained",0.55726,0.51563,0.59858
+Llama-3.2-3B-Instruct,assistant,own effect: strength,"AWQ file, adapter corrected",0.89605,0.88445,0.90966
+Llama-3.2-3B-Instruct,assistant,own effect: cosine,"AWQ file, adapter corrected",0.907,0.90008,0.91454
+Llama-3.2-3B-Instruct,assistant,own effect: relative squared error,"AWQ file, adapter corrected",0.18391,0.16908,0.19748
+Llama-3.2-3B-Instruct,assistant,own effect: strength,"plain 4 bits, adapter as trained",0.86788,0.84828,0.88687
+Llama-3.2-3B-Instruct,assistant,own effect: cosine,"plain 4 bits, adapter as trained",0.87056,0.85916,0.88187
+Llama-3.2-3B-Instruct,assistant,own effect: relative squared error,"plain 4 bits, adapter as trained",0.25808,0.2369,0.27961
+Llama-3.2-3B-Instruct,severity scores,own effect: strength,"AWQ file, adapter as trained",0.75707,0.67826,0.81722
+Llama-3.2-3B-Instruct,severity scores,own effect: cosine,"AWQ file, adapter as trained",0.75078,0.7093,0.78147
+Llama-3.2-3B-Instruct,severity scores,own effect: relative squared error,"AWQ file, adapter as trained",0.50269,0.45476,0.55816
+Llama-3.2-3B-Instruct,severity scores,own effect: strength,"AWQ file, adapter corrected",0.81304,0.73694,0.86819
+Llama-3.2-3B-Instruct,severity scores,own effect: cosine,"AWQ file, adapter corrected",0.79809,0.75432,0.82799
+Llama-3.2-3B-Instruct,severity scores,own effect: relative squared error,"AWQ file, adapter corrected",0.41175,0.36039,0.4841
+Llama-3.2-3B-Instruct,severity scores,own effect: strength,"plain 4 bits, adapter as trained",0.86499,0.82178,0.90213
+Llama-3.2-3B-Instruct,severity scores,own effect: cosine,"plain 4 bits, adapter as trained",0.7587,0.73378,0.78075
+Llama-3.2-3B-Instruct,severity scores,own effect: relative squared error,"plain 4 bits, adapter as trained",0.56985,0.52205,0.62038
+Llama-3.2-3B-Instruct,robot moves,own effect: strength,"AWQ file, adapter as trained",0.85035,0.79711,0.88788
+Llama-3.2-3B-Instruct,robot moves,own effect: cosine,"AWQ file, adapter as trained",0.84347,0.82057,0.86048
+Llama-3.2-3B-Instruct,robot moves,own effect: relative squared error,"AWQ file, adapter as trained",0.31568,0.28772,0.35143
+Llama-3.2-3B-Instruct,robot moves,own effect: strength,"AWQ file, adapter corrected",0.87794,0.82722,0.91287
+Llama-3.2-3B-Instruct,robot moves,own effect: cosine,"AWQ file, adapter corrected",0.86775,0.84097,0.88585
+Llama-3.2-3B-Instruct,robot moves,own effect: relative squared error,"AWQ file, adapter corrected",0.26774,0.23467,0.31544
+Llama-3.2-3B-Instruct,robot moves,own effect: strength,"plain 4 bits, adapter as trained",0.91684,0.89015,0.94235
+Llama-3.2-3B-Instruct,robot moves,own effect: cosine,"plain 4 bits, adapter as trained",0.83192,0.8195,0.84401
+Llama-3.2-3B-Instruct,robot moves,own effect: relative squared error,"plain 4 bits, adapter as trained",0.38088,0.35698,0.40455
+Llama-3.2-3B-Instruct,C++ to Python,own effect: strength,"AWQ file, adapter as trained",0.89718,0.86775,0.92461
+Llama-3.2-3B-Instruct,C++ to Python,own effect: cosine,"AWQ file, adapter as trained",0.77886,0.76286,0.79438
+Llama-3.2-3B-Instruct,C++ to Python,own effect: relative squared error,"AWQ file, adapter as trained",0.53255,0.48993,0.58095
+Llama-3.2-3B-Instruct,C++ to Python,own effect: strength,"AWQ file, adapter corrected",0.89822,0.88356,0.91234
+Llama-3.2-3B-Instruct,C++ to Python,own effect: cosine,"AWQ file, adapter corrected",0.89674,0.88915,0.90401
+Llama-3.2-3B-Instruct,C++ to Python,own effect: relative squared error,"AWQ file, adapter corrected",0.20686,0.19321,0.22082
+Llama-3.2-3B-Instruct,C++ to Python,own effect: strength,"plain 4 bits, adapter as trained",0.89657,0.87564,0.91487
+Llama-3.2-3B-Instruct,C++ to Python,own effect: cosine,"plain 4 bits, adapter as trained",0.8521,0.83946,0.86369
+Llama-3.2-3B-Instruct,C++ to Python,own effect: relative squared error,"plain 4 bits, adapter as trained",0.31397,0.29007,0.3395
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: strength,"AWQ file, adapter as trained",0.87647,0.8564,0.89755
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: cosine,"AWQ file, adapter as trained",0.83952,0.82248,0.85359
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: relative squared error,"AWQ file, adapter as trained",0.33701,0.30507,0.37937
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: strength,"AWQ file, adapter corrected",0.91552,0.89915,0.93194
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: cosine,"AWQ file, adapter corrected",0.86868,0.84741,0.88479
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: relative squared error,"AWQ file, adapter corrected",0.27971,0.24215,0.33395
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: strength,"plain 4 bits, adapter as trained",0.9118,0.88109,0.93924
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: cosine,"plain 4 bits, adapter as trained",0.82164,0.79871,0.84152
+Llama-3.2-3B-Instruct,emotional dialogue,own effect: relative squared error,"plain 4 bits, adapter as trained",0.40789,0.3638,0.46175

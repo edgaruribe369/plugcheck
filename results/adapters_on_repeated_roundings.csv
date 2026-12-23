@@ -1,0 +1,21 @@
+rounding,KL of the rounded file from the original,adapter for,KL from the goal: no adapter,KL from the goal: as trained,KL from the goal: corrected,relative squared error of the own effect as trained,relative squared error of the own effect corrected
+1,0.79715,Python questions,0.81457,0.77996,0.76509,0.6237,0.58353
+1,0.79715,"bank messages, long prompt",0.44686,0.46055,0.42088,0.98328,0.9167
+1,0.79715,"bank messages, short prompt",1.0395,0.44988,0.68113,2.0856,1.0462
+1,0.79715,bus questions,1.4285,0.95588,0.70574,0.49232,0.41553
+1,0.79715,family assistant,0.8412,0.83976,0.83437,0.61869,0.59788
+2,0.75411,Python questions,0.77187,0.73279,0.71013,0.62875,0.60806
+2,0.75411,"bank messages, long prompt",0.42258,0.44987,0.40601,1.0902,0.97625
+2,0.75411,"bank messages, short prompt",0.99884,0.38705,0.51414,1.8444,1.7661
+2,0.75411,bus questions,1.4068,0.85914,0.54751,0.50307,0.42886
+2,0.75411,family assistant,0.79636,0.81554,0.81219,0.69302,0.70592
+3,0.73467,Python questions,0.74576,0.71697,0.70039,0.61273,0.55995
+3,0.73467,"bank messages, long prompt",0.41574,0.44281,0.39978,1.0227,0.9452
+3,0.73467,"bank messages, short prompt",0.98948,0.43256,0.56971,2.1531,1.4446
+3,0.73467,bus questions,1.4121,0.89717,0.61086,0.49902,0.43787
+3,0.73467,family assistant,0.78841,0.79577,0.78384,0.6129,0.56004
+4,0.34411,Python questions,0.37001,0.3292,0.31729,0.58865,0.61533
+4,0.34411,"bank messages, long prompt",0.60262,0.29411,0.42462,0.70584,1.1514
+4,0.34411,"bank messages, short prompt",0.45136,0.42707,0.34745,0.89497,0.61285
+4,0.34411,bus questions,1.3414,0.62399,0.37418,0.48949,0.40887
+4,0.34411,family assistant,0.4097,0.36344,0.37985,0.61717,0.40201

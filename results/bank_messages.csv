@@ -1,0 +1,15 @@
+prompt,version,messages,right
+short,original + adapter,400,375
+short,official AWQ file + adapter as trained,400,368
+short,official AWQ file + adapter corrected,400,370
+short,"AWQ factors only, no rounding + adapter as trained",400,375
+short,"official AWQ file, no adapter",400,0
+short,rotated copy + adapter as trained,400,3
+short,rotated copy + adapter turned,400,375
+long,original + adapter,400,370
+long,official AWQ file + adapter as trained,400,360
+long,official AWQ file + adapter corrected,400,362
+long,"AWQ factors only, no rounding + adapter as trained",400,371
+long,"official AWQ file, no adapter",400,78
+long,rotated copy + adapter as trained,400,71
+long,rotated copy + adapter turned,400,370

@@ -1,0 +1,4 @@
+version,overlap of the firings with the original,firings per word,share of the original firings kept,cosine of the activations
+"public rotated file, dictionary as it is",0.0025726,607.09,0.30966,0.032525
+"public rotated file, dictionary turned",0.4242,5.6801,0.63138,0.87891
+"our own 4-bit rounding, dictionary as it is",0.54527,4.7528,0.68348,0.88509

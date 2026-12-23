@@ -1,0 +1,175 @@
+{
+ "M1": {
+  "met": true,
+  "parts": {
+   "qwen": true,
+   "pythia": true
+  }
+ },
+ "M2": {
+  "met": true,
+  "parts": {
+   "qwen": true,
+   "pythia": true
+  }
+ },
+ "M3": {
+  "met": true,
+  "parts": {
+   "llama": true
+  }
+ },
+ "M4": {
+  "met": true,
+  "parts": {
+   "detection": true,
+   "false alarms": true
+  }
+ },
+ "M5": {
+  "met": true,
+  "parts": {
+   "as trained": true,
+   "turned": true
+  }
+ },
+ "M6": {
+  "met": false,
+  "parts": {
+   "pythia q4": true,
+   "pythia q3": false,
+   "qwen q4": true,
+   "qwen q3": false,
+   "llama q4": true,
+   "llama q3": false
+  }
+ },
+ "M7": {
+  "met": true,
+  "parts": {
+   "floor": true
+  }
+ },
+ "M8": {
+  "met": true,
+  "parts": {
+   "blur": true,
+   "shift": true
+  }
+ },
+ "M9": {
+  "met": false,
+  "parts": {
+   "pythia": true,
+   "qwen": false,
+   "llama": false
+  }
+ },
+ "M10": {
+  "met": false,
+  "parts": {
+   "qwen": false,
+   "llama": false
+  }
+ },
+ "M11": {
+  "met": true,
+  "parts": {
+   "as is": true,
+   "turned": true
+  }
+ },
+ "M12": {
+  "met": false,
+  "parts": {
+   "closer": false
+  }
+ },
+ "M13": {
+  "met": true,
+  "parts": {
+   "as trained": true,
+   "corrected": true
+  }
+ },
+ "M14": {
+  "met": false,
+  "parts": {
+   "at least 9 of 10": false,
+   "median": false
+  }
+ },
+ "M15": {
+  "met": false,
+  "parts": {
+   "one adapter 3 points worse as trained": false,
+   "corrected within 3 points of the original": true
+  }
+ },
+ "M16": {
+  "met": false,
+  "parts": {
+   "as trained below 10%": false,
+   "turned as on the original": true
+  }
+ },
+ "M17": {
+  "met": false,
+  "parts": {
+   "within 1%": false,
+   "signs": false
+  }
+ },
+ "M18": {
+  "met": false,
+  "parts": {
+   "as it is": true,
+   "turned": false
+  }
+ },
+ "M19": {
+  "met": false,
+  "parts": {
+   "Llama 3.2 3B": false
+  }
+ },
+ "M20": {
+  "met": null,
+  "parts": {
+   "Llama 3.2 3B": true
+  }
+ },
+ "M21": {
+  "met": null,
+  "parts": {
+   "Llama 3.2 3B": true
+  }
+ },
+ "M22": {
+  "met": null,
+  "parts": {}
+ },
+ "M23": {
+  "met": null,
+  "parts": {}
+ },
+ "M24": {
+  "met": null,
+  "parts": {
+   "Llama 3.2 3B": true
+  }
+ },
+ "M25": {
+  "met": true,
+  "parts": {
+   "llama": true
+  }
+ },
+ "M26": {
+  "met": true,
+  "parts": {
+   "detection": true,
+   "false alarms": true
+  }
+ }
+}

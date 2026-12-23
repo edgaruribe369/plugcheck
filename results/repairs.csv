@@ -1,0 +1,41 @@
+model,version,working detectors,repair,words read by both models,labeled texts used (mean),"found, old threshold","false alarms, old threshold","found, fresh threshold","false alarms, fresh threshold"
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,as it was,,,0.23238,0.23477,0.016794,0.0082837
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,key,,,0.53636,0.026487,0.55871,0.010875
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 5 texts",80,,6.7204e-05,0,0.16699,0.0090628
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 10 texts",146,,0.00020161,0,0.21621,0.0093515
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 25 texts",329,,0.077462,0.00015681,0.30465,0.0083185
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 50 texts",703,,0.18607,0.00089612,0.37327,0.0088338
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 100 texts",1413,,0.33543,0.0021208,0.47057,0.0099663
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 200 texts",2882,,0.43449,0.0037063,0.52182,0.0095705
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"all words, 400 texts",5690,,0.47631,0.0048363,0.54815,0.010302
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"one state, 25 texts",,,0.00026882,0.0001369,0.11332,0.0057199
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"one state, 50 texts",,,0.00013441,0.0001618,0.14169,0.0043485
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"one state, 100 texts",,,0.01257,0.0002315,0.17962,0.0031363
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"one state, 200 texts",,,0.12804,0.00053271,0.23818,0.0036615
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"one state, 400 texts",,,0.20754,0.0014562,0.3095,0.0044007
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"labels, 10 per class",,20,0.34662,0.16059,0.38124,0.0089433
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"labels, 25 per class",,50,0.3746,0.14391,0.43654,0.009008
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"labels, 50 per class",,100,0.37452,0.11661,0.4767,0.0092121
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"labels, 100 per class",,200,0.46168,0.16243,0.50701,0.010076
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"labels, 200 per class",,400,0.47701,0.1517,0.54391,0.010509
+Llama-3.2-1B-Instruct,public turned 4-bit file,62,"labels, all",,981,0.4866,0.14538,0.58793,0.011266
+Qwen2.5-0.5B-Instruct,turned copy,55,as it was,,,0.39066,0.38583,0.013365,0.0099923
+Qwen2.5-0.5B-Instruct,turned copy,55,key,,,0.65082,0.0099806,0.65082,0.0099806
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 5 texts",77,,0.0027621,0.00021383,0.20461,0.0080591
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 10 texts",140,,0.089752,0.00054545,0.37048,0.0092983
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 25 texts",309,,0.35072,0.0024699,0.52677,0.01009
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 50 texts",670,,0.57428,0.0066955,0.62297,0.0098156
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 100 texts",1350,,0.65082,0.0099806,0.65082,0.0099806
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 200 texts",2758,,0.65082,0.0099806,0.65082,0.0099806
+Qwen2.5-0.5B-Instruct,turned copy,55,"all words, 400 texts",5452,,0.65082,0.0099806,0.65082,0.0099806
+Qwen2.5-0.5B-Instruct,turned copy,55,"one state, 25 texts",,,0.0016573,0.00030644,0.14978,0.0068841
+Qwen2.5-0.5B-Instruct,turned copy,55,"one state, 50 texts",,,0.040656,0.00062975,0.26135,0.006965
+Qwen2.5-0.5B-Instruct,turned copy,55,"one state, 100 texts",,,0.23892,0.0022766,0.39096,0.007233
+Qwen2.5-0.5B-Instruct,turned copy,55,"one state, 200 texts",,,0.40366,0.0045982,0.4843,0.0083308
+Qwen2.5-0.5B-Instruct,turned copy,55,"one state, 400 texts",,,0.54023,0.0073878,0.56984,0.0084821
+Qwen2.5-0.5B-Instruct,turned copy,55,"labels, 10 per class",,20,0.59911,0.2281,0.44273,0.0096997
+Qwen2.5-0.5B-Instruct,turned copy,55,"labels, 25 per class",,50,0.62199,0.19882,0.50678,0.01018
+Qwen2.5-0.5B-Instruct,turned copy,55,"labels, 50 per class",,100,0.65654,0.17672,0.54191,0.01033
+Qwen2.5-0.5B-Instruct,turned copy,55,"labels, 100 per class",,200,0.6993,0.16863,0.56911,0.010354
+Qwen2.5-0.5B-Instruct,turned copy,55,"labels, 200 per class",,400,0.72626,0.16138,0.61344,0.010402
+Qwen2.5-0.5B-Instruct,turned copy,55,"labels, all",,975,0.74075,0.16697,0.64684,0.010193
