@@ -100,6 +100,20 @@ Twelve public LoRA adapters on much used 4-bit AWQ files of Llama 3.2 3B and Lla
 * Which ones suffer most? The files alone don't tell, but the strength of the adapter does: in both models, the two adapters that change the answers of the original most are the two that lose the most. (Rank correlation 0.7 and 0.8, five and seven adapters.)
 * Rewritten, all twelve come closer to the goal, four of them by 31% to 77%, the others by 1% to 14%. The rest of the distance is the rounding of the file.
 
+**Could another method carry the adapter over?** Some published ways move an adapter from one model to another by the weights alone. None was made for turned copies, so this is a comparison and not a criticism. We tried them on our turned copy of Qwen2.5 0.5B with nine public adapters. The number is the distance from the goal, as a multiple of the distance without any adapter (median; 1 = no better than no adapter, 0 = goal hit):
+
+| way | distance |
+|---|---|
+| copied as trained | 1.41 |
+| [Cross-LoRA](https://arxiv.org/abs/2508.05232), rank 320 | 1.01 |
+| [SimpleLinear](https://doi.org/10.5445/IR/1000197764), as printed | answers destroyed (8 of 9) |
+| SimpleLinear with the map on the side of the hidden state | 0.03 |
+| least squares map between the word tables | 0.21 |
+| the same map, with the gains of the norms | 0.00 |
+| our key, with the gains of the norms | 0.00 |
+
+On the same copy rounded to 4 bits, the last two ways are equally good, and SimpleLinear needs a cutoff for small singular values to keep up. So the repair isn't hard to find, once you know that the copy was turned.
+
 Every number behind the tables of the paper is in `results/`.
 
 ## How to repeat
@@ -109,7 +123,7 @@ python tests/test_plugcheck.py                                                  
 python plugcheck.py Qwen/Qwen2.5-0.5B-Instruct Qwen/Qwen2.5-0.5B-Instruct-AWQ           # 50 MB
 ```
 
-The paper names all models, texts and settings. The marks that we wrote down before the runs are in `marks.md`, word for word, and Table 5 of the paper shows what came out, with every one that we missed.
+The paper names all models, texts and settings. The marks that we wrote down before the runs are in `marks.md`, word for word, and Table 6 of the paper shows what came out, with every one that we missed.
 
 ## What it can't do
 
@@ -122,7 +136,12 @@ The paper names all models, texts and settings. The marks that we wrote down bef
 
 ## What was known before
 
-That a Llama-like model can be turned without changing its answers is known, and the compression tools rest on it. Others measured before us that probes survive plain rounding. We found no earlier report that detectors or adapters break in rewritten files, and no tool that repairs them. If you know one, please open an issue.
+* That a Llama-like model can be turned without changing its answers is known, and the compression tools rest on it.
+* Others measured before us that probes survive plain rounding.
+* Reading a map between two models from their word tables isn't our idea either. [Emb2Emb](https://arxiv.org/abs/2503.21073) does it for steering vectors and [LoRASuite](https://arxiv.org/abs/2505.13515) for adapters. What we add: when one map fits every block exactly, that it's a rotation and how exact it is, and the gains and factors that such a map leaves out.
+* In May 2026, a user of vLLM [reported](https://github.com/vllm-project/vllm/issues/42488) an adapter that works on the original and fails on an AWQ file. We can't say whether the factors are the reason.
+
+We found no other report about plug-ins in rewritten files, and no tool that repairs them. If you know one, please open an issue.
 
 ## Files
 

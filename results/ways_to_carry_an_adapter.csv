@@ -1,0 +1,230 @@
+adapter for,sha256 of the adapter file,copy,way,KL from the goal,other next word
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,original,no adapter,0.035965,0.087108
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,original,no adapter,0.34042,0.17857
+reward training,28a725b6625f56c1211f110f25952cc41de1fd49da62ef934422e34ecee0387c,original,no adapter,2.1e-08,0
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,original,no adapter,0.33421,0.26916
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,original,no adapter,0.00045467,0.010453
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,original,no adapter,1.1343,0.4007
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,original,no adapter,0.00031883,0.0026132
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,original,no adapter,0.00010501,0.0026132
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,original,no adapter,0.089671,0.16115
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,original,no adapter,0.0063495,0.044425
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits",copied as trained,0.050878,0.11498
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits","Cross-LoRA, rank 320",0.036077,0.08885
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits","Cross-LoRA, full rank",0.03779,0.10453
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits","SimpleLinear, as printed",13.159,1
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",0.0013615,0.030488
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits",least squares map of the word tables,0.0033283,0.041812
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits","least squares map of the word tables, with the gains",1e-09,0.00087108
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy, 16 bits","key, with the gains",1e-09,0.00087108
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits",copied as trained,0.51564,0.23955
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits","Cross-LoRA, rank 320",0.34135,0.18293
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits","Cross-LoRA, full rank",0.34363,0.20122
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits","SimpleLinear, as printed",13.309,1
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",0.0093776,0.046167
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits",least squares map of the word tables,0.28649,0.1507
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits","least squares map of the word tables, with the gains",2e-09,0
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 16 bits","key, with the gains",1e-09,0
+reward training,28a725b6625f56c1211f110f25952cc41de1fd49da62ef934422e34ecee0387c,"turned copy, 16 bits",copied as trained,3.9e-08,0
+reward training,28a725b6625f56c1211f110f25952cc41de1fd49da62ef934422e34ecee0387c,"turned copy, 16 bits","Cross-LoRA, rank 320",2.5e-08,0
+reward training,28a725b6625f56c1211f110f25952cc41de1fd49da62ef934422e34ecee0387c,"turned copy, 16 bits","Cross-LoRA, full rank",2.5e-08,0
+reward training,28a725b6625f56c1211f110f25952cc41de1fd49da62ef934422e34ecee0387c,"turned copy, 16 bits","key, with the gains",1e-09,0
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits",copied as trained,0.39642,0.28136
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits","Cross-LoRA, rank 320",0.33415,0.26568
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits","Cross-LoRA, full rank",0.34513,0.25784
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits","SimpleLinear, as printed",11.704,1
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",0.01104,0.058362
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits",least squares map of the word tables,0.18732,0.18031
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits","least squares map of the word tables, with the gains",2e-09,0
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 16 bits","key, with the gains",1e-09,0
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits",copied as trained,0.0007712,0.012195
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits","Cross-LoRA, rank 320",0.00046311,0.011324
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits","Cross-LoRA, full rank",0.00049415,0.011324
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits","SimpleLinear, as printed",8.2421,0.90854
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",2.4498e-05,0.0043554
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits",least squares map of the word tables,8.6891e-05,0.0034843
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits","least squares map of the word tables, with the gains",1e-09,0
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"turned copy, 16 bits","key, with the gains",1e-09,0
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits",copied as trained,1.3665,0.43031
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits","Cross-LoRA, rank 320",1.1428,0.40244
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits","Cross-LoRA, full rank",1.1851,0.4007
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits","SimpleLinear, as printed",15.698,1
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",0.022581,0.074042
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits",least squares map of the word tables,0.24004,0.21951
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits","least squares map of the word tables, with the gains",5e-09,0
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 16 bits","key, with the gains",1e-09,0
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits",copied as trained,0.00050639,0.0052265
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits","Cross-LoRA, rank 320",0.00032701,0.0034843
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits","Cross-LoRA, full rank",0.00037004,0.0043554
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits","SimpleLinear, as printed",8.1563,0.90592
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",1.232e-05,0.00087108
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits",least squares map of the word tables,6.7178e-05,0.0026132
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits","least squares map of the word tables, with the gains",1e-09,0
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"turned copy, 16 bits","key, with the gains",1e-09,0
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits",copied as trained,0.00034051,0.0095819
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits","Cross-LoRA, rank 320",0.00012771,0.0026132
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits","Cross-LoRA, full rank",0.00013243,0.0043554
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits","SimpleLinear, as printed",6.301e-05,0.0034843
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",6.301e-05,0.0034843
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits",least squares map of the word tables,0.00015744,0.010453
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits","least squares map of the word tables, with the gains",1e-09,0
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"turned copy, 16 bits","key, with the gains",1e-09,0
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits",copied as trained,0.11243,0.15592
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits","Cross-LoRA, rank 320",0.090143,0.15854
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits","Cross-LoRA, full rank",0.092732,0.14895
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits","SimpleLinear, as printed",10.869,0.99913
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",0.0017523,0.026132
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits",least squares map of the word tables,0.0043256,0.044425
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits","least squares map of the word tables, with the gains",2e-09,0
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 16 bits","key, with the gains",1e-09,0
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits",copied as trained,0.0082436,0.040941
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits","Cross-LoRA, rank 320",0.0064136,0.044425
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits","Cross-LoRA, full rank",0.0064973,0.044425
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits","SimpleLinear, as printed",8.9037,0.98258
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits","SimpleLinear, on the side of the hidden state",0.00013834,0.0026132
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits",least squares map of the word tables,0.0006433,0.02439
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits","least squares map of the word tables, with the gains",1e-09,0
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"turned copy, 16 bits","key, with the gains",1e-09,0
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits",no adapter,1.6697,0.46254
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits",no adapter,0.73142,0.34408
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits",no adapter,0.73747,0.39111
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits",no adapter,0.71139,0.3676
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits",copied as trained,1.9148,0.49739
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","Cross-LoRA, rank 320",1.6935,0.46254
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","Cross-LoRA, full rank",1.7204,0.46951
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","SimpleLinear, as printed",15.719,1
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state",14.083,1
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.01",0.9455,0.38502
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.03",0.9447,0.38676
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.1",1.0028,0.3946
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.3",1.1868,0.42596
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits",least squares map of the word tables,1.1557,0.43554
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","least squares map of the word tables, with the gains",0.928,0.38763
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"turned copy, 4 bits","key, with the gains",0.92801,0.38763
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits",copied as trained,0.8762,0.36585
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","Cross-LoRA, rank 320",0.73944,0.34321
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","Cross-LoRA, full rank",0.73346,0.34146
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","SimpleLinear, as printed",13.123,1
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state",11.785,1
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.01",0.57355,0.32317
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.03",0.57428,0.32927
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.1",0.65623,0.32927
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.3",0.69195,0.34321
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits",least squares map of the word tables,0.70376,0.33275
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","least squares map of the word tables, with the gains",0.5639,0.32317
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"turned copy, 4 bits","key, with the gains",0.5639,0.32317
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits",copied as trained,0.82833,0.40854
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","Cross-LoRA, rank 320",0.74976,0.39111
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","Cross-LoRA, full rank",0.766,0.39547
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","SimpleLinear, as printed",11.558,1
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state",12.288,1
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.01",0.54169,0.34756
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.03",0.54207,0.34669
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.1",0.58478,0.35366
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.3",0.6465,0.36847
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits",least squares map of the word tables,0.64384,0.36847
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","least squares map of the word tables, with the gains",0.5363,0.34756
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"turned copy, 4 bits","key, with the gains",0.5363,0.34756
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits",copied as trained,0.7305,0.37544
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","Cross-LoRA, rank 320",0.71476,0.37021
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","Cross-LoRA, full rank",0.71878,0.36934
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","SimpleLinear, as printed",11.092,1
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state",8.9515,0.973
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.01",0.67334,0.35889
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.03",0.67365,0.36063
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.1",0.67633,0.35366
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","SimpleLinear, on the side of the hidden state, cutoff 0.3",0.69139,0.36411
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits",least squares map of the word tables,0.67968,0.36063
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","least squares map of the word tables, with the gains",0.6794,0.35627
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"turned copy, 4 bits","key, with the gains",0.6794,0.35627
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"AWQ factors, not rounded",copied as trained,0.011405,0.037935
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"AWQ factors, not rounded","SimpleLinear, as printed",0.012286,0.048472
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"AWQ factors, not rounded",corrected with the factors,0,0
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,official AWQ file,copied as trained,0.24396,0.2666
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,official AWQ file,"SimpleLinear, as printed",6.7944,0.91465
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,official AWQ file,corrected with the factors,0.23633,0.27292
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"AWQ factors, not rounded",copied as trained,0.13591,0.10537
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"AWQ factors, not rounded","SimpleLinear, as printed",0.26144,0.1254
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,"AWQ factors, not rounded",corrected with the factors,0,0
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,copied as trained,0.2081,0.27608
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,"SimpleLinear, as printed",14.148,0.99895
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,corrected with the factors,0.38151,0.30242
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"AWQ factors, not rounded",copied as trained,0.17411,0.17176
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"AWQ factors, not rounded","SimpleLinear, as printed",0.41721,0.23393
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"AWQ factors, not rounded",corrected with the factors,0,0
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,copied as trained,0.54797,0.32455
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,"SimpleLinear, as printed",13.792,0.99895
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,corrected with the factors,0.31599,0.27819
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"AWQ factors, not rounded",copied as trained,0.09886,0.13593
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"AWQ factors, not rounded","SimpleLinear, as printed",0.22192,0.1549
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,"AWQ factors, not rounded",corrected with the factors,0,0
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,copied as trained,0.35983,0.31612
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,"SimpleLinear, as printed",13.194,0.99895
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,corrected with the factors,0.28201,0.30769
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"AWQ factors, not rounded",copied as trained,0.031221,0.065332
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"AWQ factors, not rounded","SimpleLinear, as printed",0.10618,0.10011
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,"AWQ factors, not rounded",corrected with the factors,0,0
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,copied as trained,0.28206,0.27713
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,"SimpleLinear, as printed",5.2164,0.85774
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,corrected with the factors,0.28527,0.2803
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"AWQ factors, not rounded",copied as trained,0.00017563,0.0052687
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"AWQ factors, not rounded","SimpleLinear, as printed",0.00020062,0.0063224
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,"AWQ factors, not rounded",corrected with the factors,0,0
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,official AWQ file,copied as trained,0.24661,0.26765
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,official AWQ file,"SimpleLinear, as printed",0.95916,0.4784
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,official AWQ file,corrected with the factors,0.24784,0.26765
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"AWQ factors, not rounded",copied as trained,0.00011903,0
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"AWQ factors, not rounded","SimpleLinear, as printed",0.00010897,0.0021075
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,"AWQ factors, not rounded",corrected with the factors,0,0
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,official AWQ file,copied as trained,0.24614,0.26765
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,official AWQ file,"SimpleLinear, as printed",0.92931,0.44995
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,official AWQ file,corrected with the factors,0.24697,0.26765
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"AWQ factors, not rounded",copied as trained,2.8848e-05,0.004215
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"AWQ factors, not rounded","SimpleLinear, as printed",7.4897e-05,0.0031612
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,"AWQ factors, not rounded",corrected with the factors,0,0
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,official AWQ file,copied as trained,0.24289,0.2666
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,official AWQ file,"SimpleLinear, as printed",0.30296,0.30348
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,official AWQ file,corrected with the factors,0.24366,0.2666
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"AWQ factors, not rounded",copied as trained,0.0027278,0.01686
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"AWQ factors, not rounded","SimpleLinear, as printed",0.01248,0.029505
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,"AWQ factors, not rounded",corrected with the factors,0,0
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,official AWQ file,copied as trained,0.27152,0.27081
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,official AWQ file,"SimpleLinear, as printed",1.9606,0.60906
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,official AWQ file,corrected with the factors,0.25763,0.26238
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,"SimpleLinear, as printed, cutoff 0.01",0.79438,0.35195
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,"SimpleLinear, as printed, cutoff 0.03",0.81194,0.36143
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,"SimpleLinear, as printed, cutoff 0.1",0.91214,0.37724
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,official AWQ file,"SimpleLinear, as printed, cutoff 0.3",0.80839,0.40042
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,"SimpleLinear, as printed, cutoff 0.01",0.41555,0.29821
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,"SimpleLinear, as printed, cutoff 0.03",0.41709,0.2961
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,"SimpleLinear, as printed, cutoff 0.1",0.37925,0.30875
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,official AWQ file,"SimpleLinear, as printed, cutoff 0.3",0.49931,0.30348
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,"SimpleLinear, as printed, cutoff 0.01",0.44345,0.31085
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,"SimpleLinear, as printed, cutoff 0.03",0.44293,0.31401
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,"SimpleLinear, as printed, cutoff 0.1",0.43601,0.32034
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,official AWQ file,"SimpleLinear, as printed, cutoff 0.3",0.33543,0.33087
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,"SimpleLinear, as printed, cutoff 0.01",0.25802,0.2824
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,"SimpleLinear, as printed, cutoff 0.03",0.25946,0.28767
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,"SimpleLinear, as printed, cutoff 0.1",0.26503,0.28556
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,official AWQ file,"SimpleLinear, as printed, cutoff 0.3",0.30901,0.29505
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits",copied as trained,1.354,0.43031
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits","key, with the gains",2.9863e-09,0
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits",least squares map of the word tables,0.24002,0.21951
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits","least squares map of the word tables, with the gains",5.3311e-09,0
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits","Cross-LoRA, full rank",1.0923,0.40157
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits","SimpleLinear, as printed",13.873,1
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,"copy turned by a random rotation, 16 bits","SimpleLinear, on the side of the hidden state",0.02258,0.074042
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits",copied as trained,0.047815,0.12021
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits","key, with the gains",1.044e-09,0.00087108
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits",least squares map of the word tables,0.0033285,0.042683
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits","least squares map of the word tables, with the gains",1.2344e-09,0.00087108
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits","Cross-LoRA, full rank",0.037467,0.089721
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits","SimpleLinear, as printed",15.847,1
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"copy turned by a random rotation, 16 bits","SimpleLinear, on the side of the hidden state",0.0013615,0.031359
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits",copied as trained,0.05173,0.11324
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits","key, with the gains",8.9395e-10,0.00087108
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits",least squares map of the word tables,0.0033284,0.042683
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits","least squares map of the word tables, with the gains",1.1518e-09,0.00087108
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits","Cross-LoRA, full rank",0.038359,0.1054
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits","SimpleLinear, as printed",12.415,0.99739
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,"turned copy with other signs, 16 bits","SimpleLinear, on the side of the hidden state",0.0013614,0.031359
