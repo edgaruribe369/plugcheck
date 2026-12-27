@@ -1,6 +1,6 @@
 # plugcheck
 
-> **Status, December 23, 2026: working draft, not peer reviewed.** Done: the proofs, two public rotated files, 27 public files whose word tables are rotated, a public dictionary, and 15 of 20 planned adapters. Of 26 marks written down before the runs, 11 are met, 10 are missed and 5 are open. Still open: a much used AWQ file with 8 billion weights. The missed marks are in Section 5 of the [paper](paper/plugcheck.pdf).
+> **Status, December 27, 2026: working draft, not peer reviewed.** All planned runs are done: two public rotated files, 27 public files whose word tables are rotated, a public dictionary, and public adapters on three AWQ files, the largest with 8 billion weights. Of 26 marks written down before the runs, 15 are met and 10 are missed. One could not be judged. Section 5 of the [paper](paper/plugcheck.pdf) names every miss.
 
 **Does your detector, steering vector or LoRA adapter still fit the compressed copy of its model?** Compares two model files, says what was rewritten, and rewrites the plug-in in the same way. No text, no labels, no GPU.
 
@@ -78,10 +78,26 @@ Ten public LoRA adapters for Qwen2.5 0.5B Instruct on AWQ:
 * On the official 4-bit AWQ file the rounding of the file itself is the larger error. The rewritten adapters are closer to the goal for only 4 of 10. The effect of the adapter itself arrives better for 9 of 10. So don't expect much from the rewriting on small 4-bit AWQ files.
 * Right answers of two adapters that sort bank messages, 400 messages each: 375 and 370 on the original; 368 and 360 on the AWQ file as trained, 370 and 362 rewritten; 3 and 71 on our turned copy as trained, 375 and 370 rewritten.
 
-Five public LoRA adapters on a much used 4-bit AWQ file of Llama 3.2 3B Instruct (the harm was smaller than we had expected, and one mark was missed because of it):
+Twelve public LoRA adapters on much used 4-bit AWQ files of Llama 3.2 3B and Llama 3.1 8B. How far are the answers from the goal, the original with the adapter? (KL distance on 48 passages, smaller is better. Every column is the AWQ file.)
 
-* As trained, they keep 75% to 90% of their effect on the answers. None of them fails.
-* Rewritten, all five come closer to what they do on the original: two of them by 54% and 31%, the others by 1% to 5%.
+| Llama | adapter for | no adapter | as trained | rewritten |
+|---|---|---|---|---|
+| 3.2 3B | assistant | 0.275 | 0.162 | 0.074 |
+| 3.2 3B | severity scores | 0.082 | 0.068 | 0.065 |
+| 3.2 3B | robot moves | 0.090 | 0.066 | 0.065 |
+| 3.2 3B | C++ to Python | 0.170 | 0.114 | 0.079 |
+| 3.2 3B | emotional dialogue | 0.070 | 0.066 | 0.066 |
+| 3.1 8B | sorting messages | 0.116 | 0.109 | 0.101 |
+| 3.1 8B | topic guard | 0.134 | 0.116 | 0.115 |
+| 3.1 8B | data descriptions | 0.421 | 0.544 | 0.123 |
+| 3.1 8B | function calls | 0.164 | 0.138 | 0.118 |
+| 3.1 8B | Arabic dialects | 0.210 | 0.211 | 0.109 |
+| 3.1 8B | school books | 0.197 | 0.150 | 0.141 |
+| 3.1 8B | review scores | 0.128 | 0.123 | 0.122 |
+
+* As trained, they keep 69% to 94% of their effect on the answers. That's more than we had expected, and one mark was missed because of it.
+* One of them does more harm than good. With the adapter for data descriptions the file is farther from the goal than without any adapter, 0.544 against 0.421. Rewritten, it gets to 0.123.
+* Rewritten, all twelve come closer to the goal, four of them by 31% to 77%, the others by 1% to 14%. The rest of the distance is the rounding of the file.
 
 Every number behind the tables of the paper is in `results/`.
 
@@ -101,7 +117,7 @@ The paper names all models, texts and settings. The marks that we wrote down bef
 * Plain LoRA only: no DoRA, no extra saved modules, no adapters on the word tables.
 * It repairs the rewriting, not the rounding. After any compression, set the threshold of a detector again on ordinary texts. It also can't repair a broken file: if only some of the weights were turned, it says so.
 * A rotation that's applied while the model runs isn't in the weights, and plugcheck doesn't see it.
-* Detectors were tested in models of up to 1.2 billion weights, adapters in models of up to 3 billion.
+* Detectors were tested in models of up to 1.2 billion weights, adapters in models of up to 8 billion.
 
 ## What was known before
 
@@ -112,7 +128,7 @@ That a Llama-like model can be turned without changing its answers is known, and
 | | |
 |---|---|
 | `plugcheck.py` | the program, one file, numpy only |
-| `tests/test_plugcheck.py` | 43 checks on a tiny model, a few seconds, no download |
+| `tests/test_plugcheck.py` | 57 checks on a tiny model, a few seconds, no download |
 | `marks.md` | what had to happen, written down before the runs |
 | `results/` | every number behind the tables of the paper |
 | `paper/plugcheck.pdf` | the paper |

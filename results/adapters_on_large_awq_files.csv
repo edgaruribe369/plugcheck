@@ -24,6 +24,41 @@ Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,AWQ file without the a
 Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,"AWQ file, adapter as trained",0.066482,0.061993,0.070851
 Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,"AWQ file, adapter corrected",0.066046,0.061628,0.070395
 Llama-3.2-3B-Instruct,emotional dialogue,KL from the goal,"plain 4 bits, adapter as trained",0.099144,0.092077,0.10689
+Meta-Llama-3.1-8B-Instruct,sorting messages,KL from the goal,original without the adapter,0.023031,0.018394,0.028207
+Meta-Llama-3.1-8B-Instruct,sorting messages,KL from the goal,AWQ file without the adapter,0.11608,0.091815,0.14264
+Meta-Llama-3.1-8B-Instruct,sorting messages,KL from the goal,"AWQ file, adapter as trained",0.10918,0.085651,0.13479
+Meta-Llama-3.1-8B-Instruct,sorting messages,KL from the goal,"AWQ file, adapter corrected",0.10098,0.078414,0.12575
+Meta-Llama-3.1-8B-Instruct,sorting messages,KL from the goal,"plain 4 bits, adapter as trained",0.14252,0.11312,0.1738
+Meta-Llama-3.1-8B-Instruct,topic guard,KL from the goal,original without the adapter,0.02159,0.01933,0.023918
+Meta-Llama-3.1-8B-Instruct,topic guard,KL from the goal,AWQ file without the adapter,0.1341,0.1083,0.16132
+Meta-Llama-3.1-8B-Instruct,topic guard,KL from the goal,"AWQ file, adapter as trained",0.11602,0.090806,0.14306
+Meta-Llama-3.1-8B-Instruct,topic guard,KL from the goal,"AWQ file, adapter corrected",0.11502,0.090025,0.14215
+Meta-Llama-3.1-8B-Instruct,topic guard,KL from the goal,"plain 4 bits, adapter as trained",0.15825,0.1271,0.19169
+Meta-Llama-3.1-8B-Instruct,data descriptions,KL from the goal,original without the adapter,0.43348,0.35665,0.51714
+Meta-Llama-3.1-8B-Instruct,data descriptions,KL from the goal,AWQ file without the adapter,0.42102,0.35496,0.49368
+Meta-Llama-3.1-8B-Instruct,data descriptions,KL from the goal,"AWQ file, adapter as trained",0.54358,0.46954,0.62082
+Meta-Llama-3.1-8B-Instruct,data descriptions,KL from the goal,"AWQ file, adapter corrected",0.12275,0.10166,0.14779
+Meta-Llama-3.1-8B-Instruct,data descriptions,KL from the goal,"plain 4 bits, adapter as trained",0.17592,0.15146,0.2038
+Meta-Llama-3.1-8B-Instruct,function calls,KL from the goal,original without the adapter,0.064929,0.056821,0.073954
+Meta-Llama-3.1-8B-Instruct,function calls,KL from the goal,AWQ file without the adapter,0.16446,0.13789,0.19238
+Meta-Llama-3.1-8B-Instruct,function calls,KL from the goal,"AWQ file, adapter as trained",0.13754,0.10886,0.16776
+Meta-Llama-3.1-8B-Instruct,function calls,KL from the goal,"AWQ file, adapter corrected",0.11786,0.091442,0.14571
+Meta-Llama-3.1-8B-Instruct,function calls,KL from the goal,"plain 4 bits, adapter as trained",0.15987,0.12913,0.19265
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,KL from the goal,original without the adapter,0.16395,0.13685,0.1924
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,KL from the goal,AWQ file without the adapter,0.21007,0.17296,0.24978
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,KL from the goal,"AWQ file, adapter as trained",0.21116,0.17652,0.24882
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,KL from the goal,"AWQ file, adapter corrected",0.10882,0.084379,0.13571
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,KL from the goal,"plain 4 bits, adapter as trained",0.15247,0.12274,0.18436
+Meta-Llama-3.1-8B-Instruct,school books,KL from the goal,original without the adapter,0.094718,0.082524,0.10723
+Meta-Llama-3.1-8B-Instruct,school books,KL from the goal,AWQ file without the adapter,0.19705,0.16485,0.23064
+Meta-Llama-3.1-8B-Instruct,school books,KL from the goal,"AWQ file, adapter as trained",0.14958,0.11857,0.18243
+Meta-Llama-3.1-8B-Instruct,school books,KL from the goal,"AWQ file, adapter corrected",0.14069,0.10948,0.17396
+Meta-Llama-3.1-8B-Instruct,school books,KL from the goal,"plain 4 bits, adapter as trained",0.18902,0.15093,0.22931
+Meta-Llama-3.1-8B-Instruct,review scores,KL from the goal,original without the adapter,0.008624,0.0073936,0.0098736
+Meta-Llama-3.1-8B-Instruct,review scores,KL from the goal,AWQ file without the adapter,0.12778,0.10225,0.15578
+Meta-Llama-3.1-8B-Instruct,review scores,KL from the goal,"AWQ file, adapter as trained",0.12305,0.096846,0.15181
+Meta-Llama-3.1-8B-Instruct,review scores,KL from the goal,"AWQ file, adapter corrected",0.12191,0.095941,0.15051
+Meta-Llama-3.1-8B-Instruct,review scores,KL from the goal,"plain 4 bits, adapter as trained",0.16881,0.13576,0.20411
 Llama-3.2-3B-Instruct,assistant,same next word as the goal,original without the adapter,0.79224,0.77998,0.80449
 Llama-3.2-3B-Instruct,assistant,same next word as the goal,AWQ file without the adapter,0.77337,0.76168,0.78423
 Llama-3.2-3B-Instruct,assistant,same next word as the goal,"AWQ file, adapter as trained",0.82051,0.81095,0.8299
@@ -49,6 +84,41 @@ Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,AWQ file wit
 Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,"AWQ file, adapter as trained",0.88137,0.87345,0.88946
 Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,"AWQ file, adapter corrected",0.8844,0.87696,0.89208
 Llama-3.2-3B-Instruct,emotional dialogue,same next word as the goal,"plain 4 bits, adapter as trained",0.85972,0.85065,0.86724
+Meta-Llama-3.1-8B-Instruct,sorting messages,same next word as the goal,original without the adapter,0.94428,0.9366,0.9509
+Meta-Llama-3.1-8B-Instruct,sorting messages,same next word as the goal,AWQ file without the adapter,0.86993,0.85915,0.88064
+Meta-Llama-3.1-8B-Instruct,sorting messages,same next word as the goal,"AWQ file, adapter as trained",0.87484,0.86397,0.88587
+Meta-Llama-3.1-8B-Instruct,sorting messages,same next word as the goal,"AWQ file, adapter corrected",0.87917,0.86846,0.88946
+Meta-Llama-3.1-8B-Instruct,sorting messages,same next word as the goal,"plain 4 bits, adapter as trained",0.85343,0.84199,0.86487
+Meta-Llama-3.1-8B-Instruct,topic guard,same next word as the goal,original without the adapter,0.94779,0.94265,0.95253
+Meta-Llama-3.1-8B-Instruct,topic guard,same next word as the goal,AWQ file without the adapter,0.85915,0.84812,0.8701
+Meta-Llama-3.1-8B-Instruct,topic guard,same next word as the goal,"AWQ file, adapter as trained",0.87386,0.86217,0.88497
+Meta-Llama-3.1-8B-Instruct,topic guard,same next word as the goal,"AWQ file, adapter corrected",0.8732,0.86184,0.88423
+Meta-Llama-3.1-8B-Instruct,topic guard,same next word as the goal,"plain 4 bits, adapter as trained",0.84755,0.83578,0.8594
+Meta-Llama-3.1-8B-Instruct,data descriptions,same next word as the goal,original without the adapter,0.76765,0.75237,0.78243
+Meta-Llama-3.1-8B-Instruct,data descriptions,same next word as the goal,AWQ file without the adapter,0.75809,0.74281,0.77279
+Meta-Llama-3.1-8B-Instruct,data descriptions,same next word as the goal,"AWQ file, adapter as trained",0.69534,0.67631,0.71299
+Meta-Llama-3.1-8B-Instruct,data descriptions,same next word as the goal,"AWQ file, adapter corrected",0.85278,0.84011,0.86446
+Meta-Llama-3.1-8B-Instruct,data descriptions,same next word as the goal,"plain 4 bits, adapter as trained",0.81658,0.8049,0.82827
+Meta-Llama-3.1-8B-Instruct,function calls,same next word as the goal,original without the adapter,0.91029,0.90188,0.91781
+Meta-Llama-3.1-8B-Instruct,function calls,same next word as the goal,AWQ file without the adapter,0.84959,0.83791,0.8607
+Meta-Llama-3.1-8B-Instruct,function calls,same next word as the goal,"AWQ file, adapter as trained",0.86315,0.85114,0.87492
+Meta-Llama-3.1-8B-Instruct,function calls,same next word as the goal,"AWQ file, adapter corrected",0.87108,0.8598,0.88211
+Meta-Llama-3.1-8B-Instruct,function calls,same next word as the goal,"plain 4 bits, adapter as trained",0.84812,0.83676,0.85956
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,same next word as the goal,original without the adapter,0.84714,0.83791,0.85605
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,same next word as the goal,AWQ file without the adapter,0.82279,0.81127,0.83505
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,same next word as the goal,"AWQ file, adapter as trained",0.81544,0.8018,0.82925
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,same next word as the goal,"AWQ file, adapter corrected",0.86969,0.85817,0.88162
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,same next word as the goal,"plain 4 bits, adapter as trained",0.84199,0.82859,0.85548
+Meta-Llama-3.1-8B-Instruct,school books,same next word as the goal,original without the adapter,0.87459,0.86658,0.88203
+Meta-Llama-3.1-8B-Instruct,school books,same next word as the goal,AWQ file without the adapter,0.82753,0.8156,0.83962
+Meta-Llama-3.1-8B-Instruct,school books,same next word as the goal,"AWQ file, adapter as trained",0.85417,0.84199,0.86618
+Meta-Llama-3.1-8B-Instruct,school books,same next word as the goal,"AWQ file, adapter corrected",0.85964,0.84714,0.8719
+Meta-Llama-3.1-8B-Instruct,school books,same next word as the goal,"plain 4 bits, adapter as trained",0.83325,0.8196,0.84682
+Meta-Llama-3.1-8B-Instruct,review scores,same next word as the goal,original without the adapter,0.96225,0.9576,0.96699
+Meta-Llama-3.1-8B-Instruct,review scores,same next word as the goal,AWQ file without the adapter,0.86658,0.8549,0.87786
+Meta-Llama-3.1-8B-Instruct,review scores,same next word as the goal,"AWQ file, adapter as trained",0.86969,0.85792,0.88097
+Meta-Llama-3.1-8B-Instruct,review scores,same next word as the goal,"AWQ file, adapter corrected",0.87092,0.85849,0.88285
+Meta-Llama-3.1-8B-Instruct,review scores,same next word as the goal,"plain 4 bits, adapter as trained",0.84542,0.83309,0.85744
 Llama-3.2-3B-Instruct,assistant,own effect: strength,"AWQ file, adapter as trained",0.74835,0.721,0.77639
 Llama-3.2-3B-Instruct,assistant,own effect: cosine,"AWQ file, adapter as trained",0.72894,0.70865,0.74917
 Llama-3.2-3B-Instruct,assistant,own effect: relative squared error,"AWQ file, adapter as trained",0.55726,0.51563,0.59858
@@ -94,3 +164,66 @@ Llama-3.2-3B-Instruct,emotional dialogue,own effect: relative squared error,"AWQ
 Llama-3.2-3B-Instruct,emotional dialogue,own effect: strength,"plain 4 bits, adapter as trained",0.9118,0.88109,0.93924
 Llama-3.2-3B-Instruct,emotional dialogue,own effect: cosine,"plain 4 bits, adapter as trained",0.82164,0.79871,0.84152
 Llama-3.2-3B-Instruct,emotional dialogue,own effect: relative squared error,"plain 4 bits, adapter as trained",0.40789,0.3638,0.46175
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: strength,"AWQ file, adapter as trained",0.69039,0.62033,0.76064
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: cosine,"AWQ file, adapter as trained",0.596,0.54752,0.64867
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: relative squared error,"AWQ file, adapter as trained",0.96105,0.80743,1.15
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: strength,"AWQ file, adapter corrected",0.69528,0.63209,0.75639
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: cosine,"AWQ file, adapter corrected",0.72175,0.68265,0.76182
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: relative squared error,"AWQ file, adapter corrected",0.53744,0.46728,0.61184
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: strength,"plain 4 bits, adapter as trained",0.64415,0.59291,0.69705
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: cosine,"plain 4 bits, adapter as trained",0.67095,0.61053,0.72291
+Meta-Llama-3.1-8B-Instruct,sorting messages,own effect: relative squared error,"plain 4 bits, adapter as trained",0.6334,0.52959,0.76568
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: strength,"AWQ file, adapter as trained",0.89419,0.86617,0.91925
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: cosine,"AWQ file, adapter as trained",0.91176,0.89276,0.92878
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: relative squared error,"AWQ file, adapter as trained",0.17346,0.14063,0.20991
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: strength,"AWQ file, adapter corrected",0.94248,0.92151,0.96267
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: cosine,"AWQ file, adapter corrected",0.9299,0.91284,0.94517
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: relative squared error,"AWQ file, adapter corrected",0.14228,0.11179,0.17584
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: strength,"plain 4 bits, adapter as trained",0.91549,0.88393,0.94466
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: cosine,"plain 4 bits, adapter as trained",0.90866,0.88113,0.9302
+Meta-Llama-3.1-8B-Instruct,topic guard,own effect: relative squared error,"plain 4 bits, adapter as trained",0.1841,0.14065,0.23945
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: strength,"AWQ file, adapter as trained",0.74559,0.693,0.80168
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: cosine,"AWQ file, adapter as trained",0.58221,0.54931,0.61718
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: relative squared error,"AWQ file, adapter as trained",1.1488,1.052,1.2648
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: strength,"AWQ file, adapter corrected",0.85036,0.82082,0.882
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: cosine,"AWQ file, adapter corrected",0.86297,0.84636,0.88128
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: relative squared error,"AWQ file, adapter corrected",0.27027,0.23702,0.3005
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: strength,"plain 4 bits, adapter as trained",0.78534,0.75059,0.82397
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: cosine,"plain 4 bits, adapter as trained",0.80387,0.78237,0.82732
+Meta-Llama-3.1-8B-Instruct,data descriptions,own effect: relative squared error,"plain 4 bits, adapter as trained",0.38375,0.34275,0.42141
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: strength,"AWQ file, adapter as trained",0.94494,0.82409,1.0419
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: cosine,"AWQ file, adapter as trained",0.79524,0.74067,0.83943
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: relative squared error,"AWQ file, adapter as trained",0.52204,0.43929,0.59832
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: strength,"AWQ file, adapter corrected",0.83247,0.72797,0.9138
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: cosine,"AWQ file, adapter corrected",0.84254,0.76376,0.89854
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: relative squared error,"AWQ file, adapter corrected",0.3113,0.20528,0.45256
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: strength,"plain 4 bits, adapter as trained",0.80421,0.67819,0.90769
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: cosine,"plain 4 bits, adapter as trained",0.80535,0.71959,0.86821
+Meta-Llama-3.1-8B-Instruct,function calls,own effect: relative squared error,"plain 4 bits, adapter as trained",0.38876,0.27397,0.53307
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: strength,"AWQ file, adapter as trained",0.79912,0.75576,0.84871
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: cosine,"AWQ file, adapter as trained",0.61285,0.58829,0.63842
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: relative squared error,"AWQ file, adapter as trained",1.102,1.0285,1.1761
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: strength,"AWQ file, adapter corrected",0.7743,0.73855,0.81129
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: cosine,"AWQ file, adapter corrected",0.77964,0.75402,0.80727
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: relative squared error,"AWQ file, adapter corrected",0.43776,0.385,0.48555
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: strength,"plain 4 bits, adapter as trained",0.71129,0.66472,0.76565
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: cosine,"plain 4 bits, adapter as trained",0.70966,0.67997,0.74252
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,own effect: relative squared error,"plain 4 bits, adapter as trained",0.58202,0.52974,0.63248
+Meta-Llama-3.1-8B-Instruct,school books,own effect: strength,"AWQ file, adapter as trained",0.7097,0.66783,0.75297
+Meta-Llama-3.1-8B-Instruct,school books,own effect: cosine,"AWQ file, adapter as trained",0.75493,0.72087,0.78571
+Meta-Llama-3.1-8B-Instruct,school books,own effect: relative squared error,"AWQ file, adapter as trained",0.46437,0.40954,0.52628
+Meta-Llama-3.1-8B-Instruct,school books,own effect: strength,"AWQ file, adapter corrected",0.8126,0.77137,0.85414
+Meta-Llama-3.1-8B-Instruct,school books,own effect: cosine,"AWQ file, adapter corrected",0.8276,0.80096,0.85443
+Meta-Llama-3.1-8B-Instruct,school books,own effect: relative squared error,"AWQ file, adapter corrected",0.33888,0.28875,0.38982
+Meta-Llama-3.1-8B-Instruct,school books,own effect: strength,"plain 4 bits, adapter as trained",0.76952,0.71774,0.8224
+Meta-Llama-3.1-8B-Instruct,school books,own effect: cosine,"plain 4 bits, adapter as trained",0.77099,0.73881,0.80211
+Meta-Llama-3.1-8B-Instruct,school books,own effect: relative squared error,"plain 4 bits, adapter as trained",0.45716,0.40181,0.51257
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: strength,"AWQ file, adapter as trained",0.89082,0.85463,0.92606
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: cosine,"AWQ file, adapter as trained",0.84798,0.82108,0.87283
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: relative squared error,"AWQ file, adapter as trained",0.32196,0.27024,0.37674
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: strength,"AWQ file, adapter corrected",0.87507,0.84058,0.90844
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: cosine,"AWQ file, adapter corrected",0.86699,0.84134,0.89043
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: relative squared error,"AWQ file, adapter corrected",0.26858,0.22156,0.31798
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: strength,"plain 4 bits, adapter as trained",0.82057,0.78249,0.86181
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: cosine,"plain 4 bits, adapter as trained",0.82096,0.79716,0.84604
+Meta-Llama-3.1-8B-Instruct,review scores,own effect: relative squared error,"plain 4 bits, adapter as trained",0.35792,0.31164,0.40222
