@@ -1,0 +1,13 @@
+model,adapter for,size of its effect: KL between the original with and without it,"error behind the matrices, read off the files","damage: squared error of the own effect, as trained minus corrected"
+Llama-3.2-3B-Instruct,assistant,0.23635,0.23239,0.37336
+Llama-3.2-3B-Instruct,severity scores,0.020897,0.31239,0.090945
+Llama-3.2-3B-Instruct,robot moves,0.031697,0.29245,0.04794
+Llama-3.2-3B-Instruct,C++ to Python,0.11818,0.22028,0.32569
+Llama-3.2-3B-Instruct,emotional dialogue,0.0047683,0.25487,0.057304
+Meta-Llama-3.1-8B-Instruct,sorting messages,0.023031,0.31558,0.42361
+Meta-Llama-3.1-8B-Instruct,topic guard,0.02159,0.25126,0.031182
+Meta-Llama-3.1-8B-Instruct,data descriptions,0.43348,0.21782,0.87856
+Meta-Llama-3.1-8B-Instruct,function calls,0.064929,0.26249,0.21074
+Meta-Llama-3.1-8B-Instruct,Arabic dialects,0.16395,0.21323,0.66424
+Meta-Llama-3.1-8B-Instruct,school books,0.094718,0.22322,0.1255
+Meta-Llama-3.1-8B-Instruct,review scores,0.008624,0.25663,0.05338

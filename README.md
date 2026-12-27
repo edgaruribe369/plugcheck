@@ -97,6 +97,7 @@ Twelve public LoRA adapters on much used 4-bit AWQ files of Llama 3.2 3B and Lla
 
 * As trained, they keep 69% to 94% of their effect on the answers. That's more than we had expected, and one mark was missed because of it.
 * One of them does more harm than good. With the adapter for data descriptions the file is farther from the goal than without any adapter, 0.544 against 0.421. Rewritten, it gets to 0.123.
+* Which ones suffer most? The files alone don't tell, but the strength of the adapter does: in both models, the two adapters that change the answers of the original most are the two that lose the most. (Rank correlation 0.7 and 0.8, five and seven adapters.)
 * Rewritten, all twelve come closer to the goal, four of them by 31% to 77%, the others by 1% to 14%. The rest of the distance is the rounding of the file.
 
 Every number behind the tables of the paper is in `results/`.
