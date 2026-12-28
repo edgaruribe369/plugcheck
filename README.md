@@ -114,7 +114,7 @@ Twelve public LoRA adapters on much used 4-bit AWQ files of Llama 3.2 3B and Lla
 
 On the same copy rounded to 4 bits, the last two ways are equally good, and SimpleLinear needs a cutoff for small singular values to keep up. So the repair isn't hard to find, once you know that the copy was turned.
 
-1.41 is a distance. If you only count the most likely next word, copying does little harm: the copy writes another one than the goal at 11% of the places with the adapter as trained, and at 9% without any adapter (median). For two of the nine adapters copying is even slightly better. What's lost is the adapter's work.
+1.41 is a distance. If you only count the most likely next word, copying does little harm: the copy writes another one than the goal at 11% of the places with the adapter as trained, and at 9% without any adapter (median). For two of the nine adapters copying is even slightly better. What's lost is the adapter's work. What a copied adapter adds is unrelated to its own effect (cosine between -0.07 and 0.11), so it acts like noise (`results/copied_adapters.csv`).
 
 Every number behind the tables of the paper is in `results/`.
 

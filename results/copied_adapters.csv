@@ -1,0 +1,10 @@
+adapter for,sha256 of the adapter file,"strength of what the copied adapter adds, along its own effect",cosine with its own effect,"size, compared with its own effect",formula 1 + size^2 - 2 strength,"measured: distance from the goal, as a multiple of the distance without any adapter"
+Python questions,4fd68c46616906d89f50ebad0e8e08cca579a1438759fba8036bba27cc0cfaac,-0.012086,-0.019196,0.62959,1.4206,1.4147
+"bank messages, long prompt",3931298d618f2ba254ad2eea5b9ecb8375d14f6d0846d4c054ed1bb65ba87578,0.10065,0.10859,0.92688,1.6578,1.5147
+"bank messages, short prompt",f1d04887aef7fede9e235fc893d9553563d29553aa065ed476d128d5e203e8cb,0.029481,0.054824,0.53774,1.2302,1.1861
+school math B,425f7d5fd0f10291d654b763c7099d37ec8b8b94909eaf3832b47bb08afb00e7,-0.054851,-0.072222,0.75947,1.6865,1.6962
+bus questions,4927ad13b44f39d0819038d74f272eec643b7b94437b7547940ccfdfa431179f,0.056368,0.08634,0.65286,1.3135,1.2047
+function calls,c1fb9aa543086a7ad53fc7ed29dd9366bc255ae1b30464f1aa90b0a24afe8315,-0.0053977,-0.0071491,0.75503,1.5809,1.5882
+contest task,2acc57cdf37dd5bd23a1523294d44def55c721e907de8f76052c5e69abcc623e,-0.010341,-0.0069134,1.4958,3.2581,3.2424
+family assistant,3107b846fd6d6e6afe9519c45a855c0538c175bea3e6e825f89ef758335109eb,0.021028,0.035819,0.58705,1.3026,1.2538
+school math A,ef8a44c73bcf260972ec792bec1f778ed0fe4b971166a18ef10014217f282359,0.054573,0.084741,0.644,1.3056,1.2983
