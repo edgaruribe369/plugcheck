@@ -29,7 +29,7 @@ Qwen/Qwen2.5-0.5B-Instruct-AWQ
   detectors, steering vectors, dictionaries for hidden states:  fit (check the threshold again)
   LoRA adapters made for the original:                          DO NOT FIT. Use --adapter
 
-  50 MB read
+  17 MB read
 ```
 
 Only want a quick look? This needs no program, only the files that hold the word tables and the first norm:
@@ -122,7 +122,7 @@ Every number behind the tables of the paper is in `results/`.
 
 ```
 python tests/test_plugcheck.py                                                          # no download, a few seconds
-python plugcheck.py Qwen/Qwen2.5-0.5B-Instruct Qwen/Qwen2.5-0.5B-Instruct-AWQ           # 50 MB
+python plugcheck.py Qwen/Qwen2.5-0.5B-Instruct Qwen/Qwen2.5-0.5B-Instruct-AWQ           # 17 MB
 ```
 
 The paper names all models, texts and settings. The marks that we wrote down before the runs are in `marks.md`, word for word, and Table 6 of the paper shows what came out, with every one that we missed.
